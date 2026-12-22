@@ -28,6 +28,13 @@ jobs:
           # ignore DTSTAMP-only changes so we don't commit every run
           if git diff --cached -I '^DTSTAMP:' --quiet; then
             echo "No schedule changes"; git reset -q
+            # GitHub pauses scheduled workflows after 60 days with no commits,
+            # so leave a small heartbeat commit on the 1st of each month.
+            if [ "$(date -u +%d%H)" = "0100" ]; then
+              date -u +%FT%TZ > docs/last-checked.txt
+              git add docs/last-checked.txt
+              git commit -m "Monthly heartbeat" && git push
+            fi
           else
             git commit -m "Update calendar feeds" && git push
           fi
