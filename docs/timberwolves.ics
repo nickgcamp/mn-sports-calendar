@@ -1,0 +1,1196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mn-sports-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🏀 Timberwolves
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-timberwolves-401914102@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261006T000000Z
+DTEND:20261006T030000Z
+SUMMARY:🏀 Timberwolves @ Bucks (Timberwolves 116\, Bucks 97 W)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:Final: Minnesota Timberwolves 116\, Milwaukee Bucks 97\nMinneso
+ ta Timberwolves @ Milwaukee Bucks\nTimberwolves record: 1-0\nBucks record:
+  0-1\n📺 MyMi\, Bucks App\, DAZN MIN\nPreseason\nhttps://www.espn.com/nb
+ a/game/_/gameId/401914102/timberwolves-bucks
+URL:https://www.espn.com/nba/game/_/gameId/401914102/timberwolves-bucks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401914123@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261007T230000Z
+DTEND:20261008T020000Z
+SUMMARY:🏀 Timberwolves vs Pacers (Timberwolves 112\, Pacers 123 L)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:Final: Minnesota Timberwolves 112\, Indiana Pacers 123\nMinneso
+ ta Timberwolves vs Indiana Pacers\nTimberwolves record: 1-1\nPacers record
+ : 1-0\n📺 NBA TV\, DAZN IND\, DAZN MIN\nPreseason\nhttps://www.espn.com/
+ nba/game/_/gameId/401914123/timberwolves-pacers
+URL:https://www.espn.com/nba/game/_/gameId/401914123/timberwolves-pacers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401898397@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261011T000000Z
+DTEND:20261011T030000Z
+SUMMARY:🏀 Timberwolves @ Heat (Timberwolves 125\, Heat 124 W)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:Final: Minnesota Timberwolves 125\, Miami Heat 124\nMinnesota T
+ imberwolves @ Miami Heat\nTimberwolves record: 2-1\nHeat record: 2-1\n📺
+  DAZN MIN\nPreseason\nhttps://www.espn.com/nba/game/_/gameId/401898397/tim
+ berwolves-heat
+URL:https://www.espn.com/nba/game/_/gameId/401898397/timberwolves-heat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401914124@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261012T233000Z
+DTEND:20261013T023000Z
+SUMMARY:🏀 Timberwolves @ Knicks (Timberwolves 122\, Knicks 104 W)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:Final: Minnesota Timberwolves 122\, New York Knicks 104\nMinnes
+ ota Timberwolves @ New York Knicks\nTimberwolves record: 3-1\nKnicks recor
+ d: 0-3\n📺 NBA TV\, DAZN MIN\nPreseason\nhttps://www.espn.com/nba/game/_
+ /gameId/401914124/timberwolves-knicks
+URL:https://www.espn.com/nba/game/_/gameId/401914124/timberwolves-knicks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401914125@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261015T000000Z
+DTEND:20261015T030000Z
+SUMMARY:🏀 Pistons @ Timberwolves (Pistons 128\, Timberwolves 106 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Detroit Pistons 128\, Minnesota Timberwolves 106\nDetroi
+ t Pistons @ Minnesota Timberwolves\nPistons record: 2-1\nTimberwolves reco
+ rd: 3-2\n📺 DAZN MIN\nPreseason\nhttps://www.espn.com/nba/game/_/gameId/
+ 401914125/pistons-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401914125/pistons-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401908943@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261017T000000Z
+DTEND:20261017T030000Z
+SUMMARY:🏀 Timberwolves @ Bulls (Timberwolves 116\, Bulls 133 L)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:Final: Minnesota Timberwolves 116\, Chicago Bulls 133\nMinnesot
+ a Timberwolves @ Chicago Bulls\nTimberwolves record: 3-3\nBulls record: 3-
+ 2\n📺 DAZN MIN\nPreseason\nhttps://www.espn.com/nba/game/_/gameId/401908
+ 943/timberwolves-bulls
+URL:https://www.espn.com/nba/game/_/gameId/401908943/timberwolves-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909091@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261021T233000Z
+DTEND:20261022T023000Z
+SUMMARY:🏀 Timberwolves @ Heat (Timberwolves 131\, Heat 106 W)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:Final: Minnesota Timberwolves 131\, Miami Heat 106\nMinnesota T
+ imberwolves @ Miami Heat\nTimberwolves record: 1-0\nHeat record: 0-1\n📺
+  ESPN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401909091/ti
+ mberwolves-heat
+URL:https://www.espn.com/nba/game/_/gameId/401909091/timberwolves-heat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909845@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261023T230000Z
+DTEND:20261024T020000Z
+SUMMARY:🏀 Timberwolves @ Magic (Timberwolves 115\, Magic 93 W)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:Final: Minnesota Timberwolves 115\, Orlando Magic 93\nMinnesota
+  Timberwolves @ Orlando Magic\nTimberwolves record: 2-0\nMagic record: 0-2
+ \n📺 NBA League Pass\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nb
+ a/game/_/gameId/401909845/timberwolves-magic
+URL:https://www.espn.com/nba/game/_/gameId/401909845/timberwolves-magic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909864@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261025T230000Z
+DTEND:20261026T020000Z
+SUMMARY:🏀 Raptors @ Timberwolves (Raptors 94\, Timberwolves 117 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Toronto Raptors 94\, Minnesota Timberwolves 117\nToronto
+  Raptors @ Minnesota Timberwolves\nRaptors record: 2-1\nTimberwolves recor
+ d: 3-0\n📺 NBA TV\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401909864/raptors-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909864/raptors-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909869@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261026T230000Z
+DTEND:20261027T020000Z
+SUMMARY:🏀 Timberwolves @ Cavaliers (Timberwolves 125\, Cavaliers 127 L)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:Final: Minnesota Timberwolves 125\, Cleveland Cavaliers 127\nMi
+ nnesota Timberwolves @ Cleveland Cavaliers\nTimberwolves record: 3-1\nCava
+ liers record: 2-1\n📺 NBA League Pass\, DAZN MIN\nRegular Season\nhttps:
+ //www.espn.com/nba/game/_/gameId/401909869/timberwolves-cavaliers
+URL:https://www.espn.com/nba/game/_/gameId/401909869/timberwolves-cavaliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909888@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261029T000000Z
+DTEND:20261029T030000Z
+SUMMARY:🏀 Warriors @ Timberwolves (Warriors 119\, Timberwolves 114 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Golden State Warriors 119\, Minnesota Timberwolves 114\n
+ Golden State Warriors @ Minnesota Timberwolves\nWarriors record: 2-3\nTimb
+ erwolves record: 3-2\n📺 NBA League Pass\nRegular Season\nhttps://www.es
+ pn.com/nba/game/_/gameId/401909888/warriors-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909888/warriors-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909284@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261031T000000Z
+DTEND:20261031T030000Z
+SUMMARY:🏀 Clippers @ Timberwolves (Clippers 101\, Timberwolves 127 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: LA Clippers 101\, Minnesota Timberwolves 127\nLA Clipper
+ s @ Minnesota Timberwolves\nClippers record: 1-4\nTimberwolves record: 4-2
+ \n📺 NBA League Pass\, ClipperVision\nRegular Season\nhttps://www.espn.c
+ om/nba/game/_/gameId/401909284/clippers-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909284/clippers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909901@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261101T000000Z
+DTEND:20261101T030000Z
+SUMMARY:🏀 Timberwolves @ Spurs (Timberwolves 111\, Spurs 121 L)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:Final: Minnesota Timberwolves 111\, San Antonio Spurs 121\nMinn
+ esota Timberwolves @ San Antonio Spurs\nTimberwolves record: 4-3\nSpurs re
+ cord: 4-2\n📺 NBA League Pass\, DAZN SAS\, DAZN MIN\nRegular Season\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401909901/timberwolves-spurs
+URL:https://www.espn.com/nba/game/_/gameId/401909901/timberwolves-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909915@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261103T010000Z
+DTEND:20261103T040000Z
+SUMMARY:🏀 Bucks @ Timberwolves (Bucks 100\, Timberwolves 112 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Milwaukee Bucks 100\, Minnesota Timberwolves 112\nMilwau
+ kee Bucks @ Minnesota Timberwolves\nBucks record: 1-6\nTimberwolves record
+ : 5-3\n📺 NBA League Pass\, DAZN MIN\, MyMi\, Bucks App\nRegular Season\
+ nhttps://www.espn.com/nba/game/_/gameId/401909915/bucks-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909915/bucks-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909930@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261105T013000Z
+DTEND:20261105T043000Z
+SUMMARY:🏀 Timberwolves @ Rockets (Timberwolves 117\, Rockets 107 W)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:Final: Minnesota Timberwolves 117\, Houston Rockets 107\nMinnes
+ ota Timberwolves @ Houston Rockets\nTimberwolves record: 6-3\nRockets reco
+ rd: 7-2\n📺 DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/ga
+ meId/401909930/timberwolves-rockets
+URL:https://www.espn.com/nba/game/_/gameId/401909930/timberwolves-rockets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909293@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261107T010000Z
+DTEND:20261107T040000Z
+SUMMARY:🏀 Timberwolves @ Pelicans (Timberwolves 115\, Pelicans 109 W)
+LOCATION:Smoothie King Center\, New Orleans\, LA
+DESCRIPTION:Final: Minnesota Timberwolves 115\, New Orleans Pelicans 109\nM
+ innesota Timberwolves @ New Orleans Pelicans\nTimberwolves record: 7-3\nPe
+ licans record: 4-5\n📺 GCSEN\, Pelicans.com\nRegular Season\nhttps://www
+ .espn.com/nba/game/_/gameId/401909293/timberwolves-pelicans
+URL:https://www.espn.com/nba/game/_/gameId/401909293/timberwolves-pelicans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909947@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261109T000000Z
+DTEND:20261109T030000Z
+SUMMARY:🏀 Jazz @ Timberwolves (Jazz 100\, Timberwolves 115 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Utah Jazz 100\, Minnesota Timberwolves 115\nUtah Jazz @ 
+ Minnesota Timberwolves\nJazz record: 1-9\nTimberwolves record: 8-3\n📺 D
+ AZN MIN\, KJZZ-TV\, Jazz+\nRegular Season\nhttps://www.espn.com/nba/game/_
+ /gameId/401909947/jazz-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909947/jazz-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909978@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261113T010000Z
+DTEND:20261113T040000Z
+SUMMARY:🏀 Mavericks @ Timberwolves (Mavericks 94\, Timberwolves 133 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Dallas Mavericks 94\, Minnesota Timberwolves 133\nDallas
+  Mavericks @ Minnesota Timberwolves\nMavericks record: 7-5\nTimberwolves r
+ ecord: 9-3\n📺 NBA TV\, KFAA-TV\, MavsTV\nRegular Season\nhttps://www.es
+ pn.com/nba/game/_/gameId/401909978/mavericks-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909978/mavericks-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909984@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261115T010000Z
+DTEND:20261115T040000Z
+SUMMARY:🏀 Bulls @ Timberwolves (Bulls 117\, Timberwolves 106 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Chicago Bulls 117\, Minnesota Timberwolves 106\nChicago 
+ Bulls @ Minnesota Timberwolves\nBulls record: 3-9\nTimberwolves record: 9-
+ 4\n📺 DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/4
+ 01909984/bulls-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909984/bulls-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909999@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261117T010000Z
+DTEND:20261117T040000Z
+SUMMARY:🏀 Trail Blazers @ Timberwolves (Trail Blazers 98\, Timberwolves 
+ 106 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Portland Trail Blazers 98\, Minnesota Timberwolves 106\n
+ Portland Trail Blazers @ Minnesota Timberwolves\nTrail Blazers record: 9-4
+ \nTimberwolves record: 10-4\n📺 KUNP 16\, DAZN MIN\, BlazerVision\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401909999/trail-blazers-
+ timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909999/trail-blazers-timberwo
+ lves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910003@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261118T010000Z
+DTEND:20261118T040000Z
+SUMMARY:🏀 Trail Blazers @ Timberwolves (Trail Blazers 105\, Timberwolves
+  106 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Portland Trail Blazers 105\, Minnesota Timberwolves 106\
+ nPortland Trail Blazers @ Minnesota Timberwolves\nTrail Blazers record: 9-
+ 5\nTimberwolves record: 11-4\n📺 BlazerVision\, DAZN MIN\nRegular Season
+ \nhttps://www.espn.com/nba/game/_/gameId/401910003/trail-blazers-timberwol
+ ves
+URL:https://www.espn.com/nba/game/_/gameId/401910003/trail-blazers-timberwo
+ lves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910021@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261120T010000Z
+DTEND:20261120T040000Z
+SUMMARY:🏀 Knicks @ Timberwolves (Knicks 102\, Timberwolves 99 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: New York Knicks 102\, Minnesota Timberwolves 99\nNew Yor
+ k Knicks @ Minnesota Timberwolves\nKnicks record: 9-6\nTimberwolves record
+ : 11-5\n📺 NBA TV\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910021/knicks-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910021/knicks-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910026@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261122T010000Z
+DTEND:20261122T040000Z
+SUMMARY:🏀 Grizzlies @ Timberwolves (Grizzlies 95\, Timberwolves 104 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Memphis Grizzlies 95\, Minnesota Timberwolves 104\nMemph
+ is Grizzlies @ Minnesota Timberwolves\nGrizzlies record: 12-5\nTimberwolve
+ s record: 12-5\n📺 DAZN MIN\, DAZN MEM\nRegular Season\nhttps://www.espn
+ .com/nba/game/_/gameId/401910026/grizzlies-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910026/grizzlies-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910040@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261124T003000Z
+DTEND:20261124T033000Z
+SUMMARY:🏀 Nets @ Timberwolves (Nets 116\, Timberwolves 142 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Brooklyn Nets 116\, Minnesota Timberwolves 142\nBrooklyn
+  Nets @ Minnesota Timberwolves\nNets record: 3-13\nTimberwolves record: 13
+ -5\n📺 NBCSN\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_
+ /gameId/401910040/nets-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910040/nets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909320@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261126T003000Z
+DTEND:20261126T033000Z
+SUMMARY:🏀 Timberwolves @ Thunder (Timberwolves 113\, Thunder 106 W)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:Final: Minnesota Timberwolves 113\, Oklahoma City Thunder 106\n
+ Minnesota Timberwolves @ Oklahoma City Thunder\nTimberwolves record: 14-5\
+ nThunder record: 10-9\n📺 ESPN\nRegular Season\nhttps://www.espn.com/nba
+ /game/_/gameId/401909320/timberwolves-thunder
+URL:https://www.espn.com/nba/game/_/gameId/401909320/timberwolves-thunder
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909331@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261128T013000Z
+DTEND:20261128T043000Z
+SUMMARY:🏀 Grizzlies @ Timberwolves (Grizzlies 114\, Timberwolves 109 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Memphis Grizzlies 114\, Minnesota Timberwolves 109\nMemp
+ his Grizzlies @ Minnesota Timberwolves\nGrizzlies record: 15-5\nTimberwolv
+ es record: 14-6\n📺 DAZN MIN\, DAZN MEM\nRegular Season\nhttps://www.esp
+ n.com/nba/game/_/gameId/401909331/grizzlies-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909331/grizzlies-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910060@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261130T020000Z
+DTEND:20261130T050000Z
+SUMMARY:🏀 Timberwolves @ Kings (Timberwolves 116\, Kings 98 W)
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:Final: Minnesota Timberwolves 116\, Sacramento Kings 98\nMinnes
+ ota Timberwolves @ Sacramento Kings\nTimberwolves record: 15-6\nKings reco
+ rd: 2-17\n📺 DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910060/timberwolves-kings
+URL:https://www.espn.com/nba/game/_/gameId/401910060/timberwolves-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910074@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:🏀 Timberwolves @ Trail Blazers (Timberwolves 113\, Trail Blazers
+  104 W)
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:Final: Minnesota Timberwolves 113\, Portland Trail Blazers 104\
+ nMinnesota Timberwolves @ Portland Trail Blazers\nTimberwolves record: 16-
+ 6\nTrail Blazers record: 14-7\n📺 NBC\, KUNP 16\, BlazerVision\, DAZN MI
+ N\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910074/timber
+ wolves-trail-blazers
+URL:https://www.espn.com/nba/game/_/gameId/401910074/timberwolves-trail-bla
+ zers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910084@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261203T033000Z
+DTEND:20261203T063000Z
+SUMMARY:🏀 Timberwolves @ Clippers (Timberwolves 124\, Clippers 122 W)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:Final: Minnesota Timberwolves 124\, LA Clippers 122\nMinnesota 
+ Timberwolves @ LA Clippers\nTimberwolves record: 17-6\nClippers record: 5-
+ 16\n📺 NBA TV\, ClipperVision\, DAZN MIN\nRegular Season\nhttps://www.es
+ pn.com/nba/game/_/gameId/401910084/timberwolves-clippers
+URL:https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401937100@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261207T000000Z
+DTEND:20261207T030000Z
+SUMMARY:🏀 Clippers @ Timberwolves (Clippers 104\, Timberwolves 105 W)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: LA Clippers 104\, Minnesota Timberwolves 105\nLA Clipper
+ s @ Minnesota Timberwolves\nClippers record: 5-17\nTimberwolves record: 18
+ -6\n📺 DAZN MIN\, ClipperVision\nRegular Season\nhttps://www.espn.com/nb
+ a/game/_/gameId/401937100/clippers-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401937100/clippers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401937116@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261211T030000Z
+DTEND:20261211T060000Z
+SUMMARY:🏀 Timberwolves @ Kings (Timberwolves 106\, Kings 109 L)
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:Final: Minnesota Timberwolves 106\, Sacramento Kings 109\nMinne
+ sota Timberwolves @ Sacramento Kings\nTimberwolves record: 18-7\nKings rec
+ ord: 3-20\n📺 DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/
+ gameId/401937116/timberwolves-kings
+URL:https://www.espn.com/nba/game/_/gameId/401937116/timberwolves-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910095@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:🏀 Timberwolves @ Suns (Timberwolves 131\, Suns 119 W)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:Final: Minnesota Timberwolves 131\, Phoenix Suns 119\nMinnesota
+  Timberwolves @ Phoenix Suns\nTimberwolves record: 19-7\nSuns record: 10-1
+ 4\n📺 Suns Live\, Arizona's Family 3TV\, DAZN MIN\nRegular Season\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910095/timberwolves-suns
+URL:https://www.espn.com/nba/game/_/gameId/401910095/timberwolves-suns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910113@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261215T020000Z
+DTEND:20261215T050000Z
+SUMMARY:🏀 Timberwolves @ Jazz (Timberwolves 119\, Jazz 115 W)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:Final: Minnesota Timberwolves 119\, Utah Jazz 115\nMinnesota Ti
+ mberwolves @ Utah Jazz\nTimberwolves record: 20-7\nJazz record: 7-20\n📺
+  KJZZ-TV\, Jazz+\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game
+ /_/gameId/401910113/timberwolves-jazz
+URL:https://www.espn.com/nba/game/_/gameId/401910113/timberwolves-jazz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910129@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261217T024700Z
+DTEND:20261217T054700Z
+SUMMARY:🏀 Lakers @ Timberwolves (Lakers 121\, Timberwolves 118 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Los Angeles Lakers 121\, Minnesota Timberwolves 118\nLos
+  Angeles Lakers @ Minnesota Timberwolves\nLakers record: 20-6\nTimberwolve
+ s record: 20-8\n📺 ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\, 
+ DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910129
+ /lakers-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910142@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:🏀 Lakers @ Timberwolves (Lakers 131\, Timberwolves 116 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Los Angeles Lakers 131\, Minnesota Timberwolves 116\nLos
+  Angeles Lakers @ Minnesota Timberwolves\nLakers record: 21-6\nTimberwolve
+ s record: 20-9\n📺 NBA League Pass\, Spectrum Sports Net\, Spectrum Spor
+ ts Net +\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910142
+ /lakers-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910142/lakers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910164@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261222T010000Z
+DTEND:20261222T040000Z
+SUMMARY:🏀 Suns @ Timberwolves (Suns 119\, Timberwolves 113 L)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Final: Phoenix Suns 119\, Minnesota Timberwolves 113\nPhoenix S
+ uns @ Minnesota Timberwolves\nSuns record: 15-14\nTimberwolves record: 20-
+ 10\n📺 NBA League Pass\, Suns Live\, Arizona's Family CBS5\, KPHE\, KPHO
+ \nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910164/suns-ti
+ mberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910164/suns-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910181@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261224T010000Z
+DTEND:20261224T040000Z
+SUMMARY:🏀 Timberwolves @ Bucks
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:Minnesota Timberwolves @ Milwaukee Bucks\n📺 NBA League Pass\
+ , MyMi\, Bucks App\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910181/timberwolves-bucks
+URL:https://www.espn.com/nba/game/_/gameId/401910181/timberwolves-bucks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909100@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261226T010000Z
+DTEND:20261226T040000Z
+SUMMARY:🏀 Thunder @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Oklahoma City Thunder @ Minnesota Timberwolves\n📺 ABC\, ESPN
+ \nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401909100/thunder
+ -timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910204@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261228T013000Z
+DTEND:20261228T043000Z
+SUMMARY:🏀 Timberwolves @ Warriors
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:Minnesota Timberwolves @ Golden State Warriors\n📺 NBA League
+  Pass\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/4
+ 01910204/timberwolves-warriors
+URL:https://www.espn.com/nba/game/_/gameId/401910204/timberwolves-warriors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910210@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261229T033000Z
+DTEND:20261229T063000Z
+SUMMARY:🏀 Timberwolves @ Nuggets
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:Minnesota Timberwolves @ Denver Nuggets\n📺 NBC\, DAZN MIN\nR
+ egular Season\nhttps://www.espn.com/nba/game/_/gameId/401910210/timberwolv
+ es-nuggets
+URL:https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910230@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
+SUMMARY:🏀 Nuggets @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Denver Nuggets @ Minnesota Timberwolves\n📺 Prime Video\nRegu
+ lar Season\nhttps://www.espn.com/nba/game/_/gameId/401910230/nuggets-timbe
+ rwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910230/nuggets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910243@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270103T000000Z
+DTEND:20270103T030000Z
+SUMMARY:🏀 Timberwolves @ Pacers
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:Minnesota Timberwolves @ Indiana Pacers\n📺 DAZN IND\, DAZN M
+ IN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910243/timbe
+ rwolves-pacers
+URL:https://www.espn.com/nba/game/_/gameId/401910243/timberwolves-pacers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910257@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270104T000000Z
+DTEND:20270104T030000Z
+SUMMARY:🏀 Spurs @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:San Antonio Spurs @ Minnesota Timberwolves\n📺 NBA TV\, DAZN 
+ MIN\, DAZN SAS\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910257/spurs-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910257/spurs-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910271@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270106T010000Z
+DTEND:20270106T040000Z
+SUMMARY:🏀 Timberwolves @ Rockets
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:Minnesota Timberwolves @ Houston Rockets\n📺 NBC\, DAZN MIN\n
+ Regular Season\nhttps://www.espn.com/nba/game/_/gameId/401910271/timberwol
+ ves-rockets
+URL:https://www.espn.com/nba/game/_/gameId/401910271/timberwolves-rockets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910284@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270108T003000Z
+DTEND:20270108T033000Z
+SUMMARY:🏀 Timberwolves @ Raptors
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:Minnesota Timberwolves @ Toronto Raptors\n📺 Prime Video\nReg
+ ular Season\nhttps://www.espn.com/nba/game/_/gameId/401910284/timberwolves
+ -raptors
+URL:https://www.espn.com/nba/game/_/gameId/401910284/timberwolves-raptors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910292@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
+SUMMARY:🏀 Timberwolves @ Wizards
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:Minnesota Timberwolves @ Washington Wizards\n📺 DAZN MIN\, MN
+ MT\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910292/timbe
+ rwolves-wizards
+URL:https://www.espn.com/nba/game/_/gameId/401910292/timberwolves-wizards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910317@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270112T023000Z
+DTEND:20270112T053000Z
+SUMMARY:🏀 Cavaliers @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Cleveland Cavaliers @ Minnesota Timberwolves\n📺 NBCSN\, DAZN
+  MIN\, DAZN CLE\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910317/cavaliers-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910317/cavaliers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910338@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270115T010000Z
+DTEND:20270115T040000Z
+SUMMARY:🏀 Timberwolves @ Bulls
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:Minnesota Timberwolves @ Chicago Bulls\nRegular Season\nhttps:/
+ /www.espn.com/nba/game/_/gameId/401910338/timberwolves-bulls
+URL:https://www.espn.com/nba/game/_/gameId/401910338/timberwolves-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910351@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270116T173000Z
+DTEND:20270116T203000Z
+SUMMARY:🏀 Timberwolves @ 76ers
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:Minnesota Timberwolves @ Philadelphia 76ers\n📺 DAZN MIN\nReg
+ ular Season\nhttps://www.espn.com/nba/game/_/gameId/401910351/timberwolves
+ -76ers
+URL:https://www.espn.com/nba/game/_/gameId/401910351/timberwolves-76ers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909475@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270118T220000Z
+DTEND:20270119T010000Z
+SUMMARY:🏀 Timberwolves @ Knicks
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:Minnesota Timberwolves @ New York Knicks\n📺 NBC\nRegular Sea
+ son\nhttps://www.espn.com/nba/game/_/gameId/401909475/timberwolves-knicks
+URL:https://www.espn.com/nba/game/_/gameId/401909475/timberwolves-knicks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910379@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270121T010000Z
+DTEND:20270121T040000Z
+SUMMARY:🏀 Rockets @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Houston Rockets @ Minnesota Timberwolves\n📺 DAZN MIN\nRegula
+ r Season\nhttps://www.espn.com/nba/game/_/gameId/401910379/rockets-timberw
+ olves
+URL:https://www.espn.com/nba/game/_/gameId/401910379/rockets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910396@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270123T023000Z
+DTEND:20270123T053000Z
+SUMMARY:🏀 Timberwolves @ Spurs
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:Minnesota Timberwolves @ San Antonio Spurs\n📺 ESPN\nRegular 
+ Season\nhttps://www.espn.com/nba/game/_/gameId/401910396/timberwolves-spur
+ s
+URL:https://www.espn.com/nba/game/_/gameId/401910396/timberwolves-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910409@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270124T230000Z
+DTEND:20270125T020000Z
+SUMMARY:🏀 Timberwolves @ Pistons
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:Minnesota Timberwolves @ Detroit Pistons\n📺 DAZN MIN\nRegula
+ r Season\nhttps://www.espn.com/nba/game/_/gameId/401910409/timberwolves-pi
+ stons
+URL:https://www.espn.com/nba/game/_/gameId/401910409/timberwolves-pistons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910418@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270126T010000Z
+DTEND:20270126T040000Z
+SUMMARY:🏀 Timberwolves @ Grizzlies
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:Minnesota Timberwolves @ Memphis Grizzlies\n📺 DAZN MEM\, DAZ
+ N MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910418/ti
+ mberwolves-grizzlies
+URL:https://www.espn.com/nba/game/_/gameId/401910418/timberwolves-grizzlies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910435@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270128T023000Z
+DTEND:20270128T053000Z
+SUMMARY:🏀 Nuggets @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Denver Nuggets @ Minnesota Timberwolves\n📺 ESPN\nRegular Sea
+ son\nhttps://www.espn.com/nba/game/_/gameId/401910435/nuggets-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910435/nuggets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910450@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270130T023000Z
+DTEND:20270130T053000Z
+SUMMARY:🏀 Hornets @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Charlotte Hornets @ Minnesota Timberwolves\n📺 ESPN\, DAZN CH
+ A\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910450/hornet
+ s-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910450/hornets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910462@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270131T230000Z
+DTEND:20270201T020000Z
+SUMMARY:🏀 Suns @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Phoenix Suns @ Minnesota Timberwolves\n📺 Suns Live\, Arizona
+ 's Family 3TV\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/
+ gameId/401910462/suns-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910462/suns-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910481@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270203T040000Z
+DTEND:20270203T070000Z
+SUMMARY:🏀 Timberwolves @ Trail Blazers
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:Minnesota Timberwolves @ Portland Trail Blazers\n📺 NBC\, DAZ
+ N MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910481/ti
+ mberwolves-trail-blazers
+URL:https://www.espn.com/nba/game/_/gameId/401910481/timberwolves-trail-bla
+ zers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910497@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270205T030000Z
+DTEND:20270205T060000Z
+SUMMARY:🏀 Timberwolves @ Kings
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:Minnesota Timberwolves @ Sacramento Kings\n📺 DAZN MIN\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401910497/timberwolves-k
+ ings
+URL:https://www.espn.com/nba/game/_/gameId/401910497/timberwolves-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910505@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270206T200000Z
+DTEND:20270206T230000Z
+SUMMARY:🏀 Heat @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Miami Heat @ Minnesota Timberwolves\n📺 Prime Video\nRegular 
+ Season\nhttps://www.espn.com/nba/game/_/gameId/401910505/heat-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910505/heat-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910515@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270207T203000Z
+DTEND:20270207T233000Z
+SUMMARY:🏀 Jazz @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Utah Jazz @ Minnesota Timberwolves\n📺 KJZZ-TV\, Jazz+\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401910515/jazz-timberwol
+ ves
+URL:https://www.espn.com/nba/game/_/gameId/401910515/jazz-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910530@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270210T003000Z
+DTEND:20270210T033000Z
+SUMMARY:🏀 Timberwolves @ Nets
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:Minnesota Timberwolves @ Brooklyn Nets\n📺 DAZN (YES)\, DAZN 
+ MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910530/timb
+ erwolves-nets
+URL:https://www.espn.com/nba/game/_/gameId/401910530/timberwolves-nets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910556@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270213T010000Z
+DTEND:20270213T040000Z
+SUMMARY:🏀 Timberwolves @ Celtics
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:Minnesota Timberwolves @ Boston Celtics\n📺 Prime Video\nRegu
+ lar Season\nhttps://www.espn.com/nba/game/_/gameId/401910556/timberwolves-
+ celtics
+URL:https://www.espn.com/nba/game/_/gameId/401910556/timberwolves-celtics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401909477@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270215T170000Z
+DTEND:20270215T200000Z
+SUMMARY:🏀 Timberwolves @ Hornets
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:Minnesota Timberwolves @ Charlotte Hornets\n📺 NBC\, DAZN MIN
+ \nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401909477/timberw
+ olves-hornets
+URL:https://www.espn.com/nba/game/_/gameId/401909477/timberwolves-hornets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910596@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270219T003000Z
+DTEND:20270219T033000Z
+SUMMARY:🏀 Spurs @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:San Antonio Spurs @ Minnesota Timberwolves\n📺 Prime Video\nR
+ egular Season\nhttps://www.espn.com/nba/game/_/gameId/401910596/spurs-timb
+ erwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910596/spurs-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910612@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270227T010000Z
+DTEND:20270227T040000Z
+SUMMARY:🏀 Pacers @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Indiana Pacers @ Minnesota Timberwolves\n📺 DAZN MIN\, DAZN I
+ ND\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910612/pacer
+ s-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910612/pacers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910628@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270301T000000Z
+DTEND:20270301T030000Z
+SUMMARY:🏀 Celtics @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Boston Celtics @ Minnesota Timberwolves\n📺 NBC\nRegular Seas
+ on\nhttps://www.espn.com/nba/game/_/gameId/401910628/celtics-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910628/celtics-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910644@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270303T010000Z
+DTEND:20270303T040000Z
+SUMMARY:🏀 Timberwolves @ Thunder
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:Minnesota Timberwolves @ Oklahoma City Thunder\n📺 NBC\, KSBI
+ \, Thunder App\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910644/timberwolves-thunder
+URL:https://www.espn.com/nba/game/_/gameId/401910644/timberwolves-thunder
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910666@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270306T020000Z
+DTEND:20270306T050000Z
+SUMMARY:🏀 Timberwolves @ Suns
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:Minnesota Timberwolves @ Phoenix Suns\n📺 Suns Live\, Arizona
+ 's Family 3TV\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/
+ gameId/401910666/timberwolves-suns
+URL:https://www.espn.com/nba/game/_/gameId/401910666/timberwolves-suns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910676@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270307T203000Z
+DTEND:20270307T233000Z
+SUMMARY:🏀 Timberwolves @ Nuggets
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:Minnesota Timberwolves @ Denver Nuggets\n📺 ABC\nRegular Seas
+ on\nhttps://www.espn.com/nba/game/_/gameId/401910676/timberwolves-nuggets
+URL:https://www.espn.com/nba/game/_/gameId/401910676/timberwolves-nuggets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910685@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270309T010000Z
+DTEND:20270309T040000Z
+SUMMARY:🏀 Pelicans @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:New Orleans Pelicans @ Minnesota Timberwolves\n📺 DAZN MIN\, 
+ GCSEN\, Pelicans.com\nRegular Season\nhttps://www.espn.com/nba/game/_/game
+ Id/401910685/pelicans-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910685/pelicans-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910700@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270311T023000Z
+DTEND:20270311T053000Z
+SUMMARY:🏀 Hawks @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Atlanta Hawks @ Minnesota Timberwolves\n📺 ESPN\, DAZN MIN\nR
+ egular Season\nhttps://www.espn.com/nba/game/_/gameId/401910700/hawks-timb
+ erwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910700/hawks-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910725@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270314T013000Z
+DTEND:20270314T043000Z
+SUMMARY:🏀 76ers @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Philadelphia 76ers @ Minnesota Timberwolves\n📺 ABC\nRegular 
+ Season\nhttps://www.espn.com/nba/game/_/gameId/401910725/76ers-timberwolve
+ s
+URL:https://www.espn.com/nba/game/_/gameId/401910725/76ers-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910732@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270315T000000Z
+DTEND:20270315T030000Z
+SUMMARY:🏀 Wizards @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Washington Wizards @ Minnesota Timberwolves\n📺 DAZN MIN\nReg
+ ular Season\nhttps://www.espn.com/nba/game/_/gameId/401910732/wizards-timb
+ erwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910732/wizards-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910743@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270317T000000Z
+DTEND:20270317T030000Z
+SUMMARY:🏀 Timberwolves @ Pelicans
+LOCATION:Smoothie King Center\, New Orleans\, LA
+DESCRIPTION:Minnesota Timberwolves @ New Orleans Pelicans\n📺 GCSEN\, Pel
+ icans.com\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/game
+ Id/401910743/timberwolves-pelicans
+URL:https://www.espn.com/nba/game/_/gameId/401910743/timberwolves-pelicans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910764@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270319T010000Z
+DTEND:20270319T040000Z
+SUMMARY:🏀 Timberwolves @ Jazz
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:Minnesota Timberwolves @ Utah Jazz\n📺 KJZZ-TV\, Jazz+\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401910764/timberwolves-j
+ azz
+URL:https://www.espn.com/nba/game/_/gameId/401910764/timberwolves-jazz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910791@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270323T013000Z
+DTEND:20270323T043000Z
+SUMMARY:🏀 Pistons @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Detroit Pistons @ Minnesota Timberwolves\n📺 NBCSN\nRegular S
+ eason\nhttps://www.espn.com/nba/game/_/gameId/401910791/pistons-timberwolv
+ es
+URL:https://www.espn.com/nba/game/_/gameId/401910791/pistons-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910806@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270325T000000Z
+DTEND:20270325T030000Z
+SUMMARY:🏀 Mavericks @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Dallas Mavericks @ Minnesota Timberwolves\n📺 DAZN MIN\, KFAA
+ -TV\, MavsTV\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/40191
+ 0806/mavericks-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910806/mavericks-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910820@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270327T000000Z
+DTEND:20270327T030000Z
+SUMMARY:🏀 Magic @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Orlando Magic @ Minnesota Timberwolves\nRegular Season\nhttps:/
+ /www.espn.com/nba/game/_/gameId/401910820/magic-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910820/magic-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910837@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270328T233000Z
+DTEND:20270329T023000Z
+SUMMARY:🏀 Thunder @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Oklahoma City Thunder @ Minnesota Timberwolves\n📺 NBC\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401910837/thunder-timber
+ wolves
+URL:https://www.espn.com/nba/game/_/gameId/401910837/thunder-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910840@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270329T230000Z
+DTEND:20270330T020000Z
+SUMMARY:🏀 Timberwolves @ Hawks
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:Minnesota Timberwolves @ Atlanta Hawks\n📺 DAZN MIN\nRegular 
+ Season\nhttps://www.espn.com/nba/game/_/gameId/401910840/timberwolves-hawk
+ s
+URL:https://www.espn.com/nba/game/_/gameId/401910840/timberwolves-hawks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910860@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270401T000000Z
+DTEND:20270401T030000Z
+SUMMARY:🏀 Kings @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Sacramento Kings @ Minnesota Timberwolves\n📺 DAZN MIN\nRegul
+ ar Season\nhttps://www.espn.com/nba/game/_/gameId/401910860/kings-timberwo
+ lves
+URL:https://www.espn.com/nba/game/_/gameId/401910860/kings-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910871@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270402T233000Z
+DTEND:20270403T023000Z
+SUMMARY:🏀 Warriors @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Golden State Warriors @ Minnesota Timberwolves\n📺 Prime Vide
+ o\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910871/warrio
+ rs-timberwolves
+URL:https://www.espn.com/nba/game/_/gameId/401910871/warriors-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910886@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270404T190000Z
+DTEND:20270404T220000Z
+SUMMARY:🏀 Timberwolves @ Mavericks
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:Minnesota Timberwolves @ Dallas Mavericks\n📺 NBA TV\, KFAA-T
+ V\, MavsTV\, DAZN MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910886/timberwolves-mavericks
+URL:https://www.espn.com/nba/game/_/gameId/401910886/timberwolves-mavericks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910907@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270407T023000Z
+DTEND:20270407T053000Z
+SUMMARY:🏀 Timberwolves @ Clippers
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:Minnesota Timberwolves @ LA Clippers\n📺 ClipperVision\, DAZN
+  MIN\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401910907/tim
+ berwolves-clippers
+URL:https://www.espn.com/nba/game/_/gameId/401910907/timberwolves-clippers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910916@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270408T020000Z
+DTEND:20270408T050000Z
+SUMMARY:🏀 Timberwolves @ Lakers
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:Minnesota Timberwolves @ Los Angeles Lakers\n📺 ESPN\, Spectr
+ um Sports Net\, Spectrum Sports Net +\, DAZN MIN\nRegular Season\nhttps://
+ www.espn.com/nba/game/_/gameId/401910916/timberwolves-lakers
+URL:https://www.espn.com/nba/game/_/gameId/401910916/timberwolves-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910934@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270410T020000Z
+DTEND:20270410T050000Z
+SUMMARY:🏀 Timberwolves @ Lakers
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:Minnesota Timberwolves @ Los Angeles Lakers\n📺 Spectrum Spor
+ ts Net\, Spectrum Sports Net +\nRegular Season\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910934/timberwolves-lakers
+URL:https://www.espn.com/nba/game/_/gameId/401910934/timberwolves-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-timberwolves-401910946@mn-sports-calendar
+DTSTAMP:20261222T233217Z
+DTSTART:20270412T003000Z
+DTEND:20270412T033000Z
+SUMMARY:🏀 Rockets @ Timberwolves
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:Houston Rockets @ Minnesota Timberwolves\n📺 DAZN MIN\nRegula
+ r Season\nhttps://www.espn.com/nba/game/_/gameId/401910946/rockets-timberw
+ olves
+URL:https://www.espn.com/nba/game/_/gameId/401910946/rockets-timberwolves
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
