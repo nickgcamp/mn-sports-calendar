@@ -4,9 +4,9 @@ Free, self-hosted calendar feeds for **Vikings 🏈, Timberwolves 🏀 and Wild 
 
 - Schedules come from ESPN's public schedule JSON (no API key).
 - A GitHub Action rebuilds the `.ics` files every 6 hours and commits any changes.
-- GitHub Pages serves `docs/` so your phone can subscribe.
+- Your phone subscribes straight to the raw file URL on GitHub (no hosting setup).
 
-Each event has: a title like `🏈 Panthers @ Vikings` (final score added after the game),
+Each event has: a title like `🏈 Panthers @ Vikings` (final score and W/L added after the game; "time TBD" games show as all-day),
 the venue as the location, a 3-hour block, and notes with TV channel, records and an ESPN link.
 
 ## Feeds
@@ -17,7 +17,9 @@ the venue as the location, a 3-hour block, and notes with TV channel, records an
 | Timberwolves | `docs/timberwolves.ics` |
 | Wild | `docs/wild.ics` |
 
-Subscribe URL: `https://nickgcamp.github.io/mn-sports-calendar/minnesota.ics`
+Subscribe URL: `https://raw.githubusercontent.com/nickgcamp/mn-sports-calendar/main/docs/minnesota.ics`
+
+Per-team feeds use the same URL with `vikings.ics`, `timberwolves.ics` or `wild.ics` at the end.
 
 ## iPhone
 Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → **Add Subscribed Calendar** → paste the URL → Next → Save.

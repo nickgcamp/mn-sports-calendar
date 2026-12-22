@@ -10,6 +10,7 @@ import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 TEAMS = [
     # key, sport path, espn abbrev, emoji, short name, game length (hours)
@@ -109,8 +110,16 @@ def build_event(team, ev):
         "BEGIN:VEVENT",
         f"UID:espn-{team['key']}-{ev['id']}@mn-sports-calendar",
         f"DTSTAMP:{ical_dt(datetime.now(timezone.utc))}",
-        f"DTSTART:{ical_dt(start)}",
-        f"DTEND:{ical_dt(end)}",
+    ]
+    if time_tbd:
+        # ESPN parks TBD games at midnight Eastern; show them as all-day on that date
+        day = start.astimezone(ZoneInfo("America/New_York")).date()
+        lines += [f"DTSTART;VALUE=DATE:{day:%Y%m%d}",
+                  f"DTEND;VALUE=DATE:{day + timedelta(days=1):%Y%m%d}"]
+        summary += " (time TBD)"
+    else:
+        lines += [f"DTSTART:{ical_dt(start)}", f"DTEND:{ical_dt(end)}"]
+    lines += [
         f"SUMMARY:{esc(summary)}",
     ]
     if loc:
